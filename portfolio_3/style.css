@@ -1,0 +1,200 @@
+#tela-inicial{
+    position:fixed;
+    inset:0;
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:99999;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("./flowerfield.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.caixa{
+    text-align:center;
+    color:white;
+
+    width:100%;
+    max-width:400px;
+}
+
+.caixa h1{
+    font-size:clamp(2rem, 5vw, 3rem);
+    margin-bottom:10px;
+}
+
+.caixa p{
+    font-size:clamp(1rem, 3vw, 1.2rem);
+    margin-bottom:20px;
+}
+
+#entrar-btn{
+    width:100%;
+    max-width:220px;
+
+    padding:12px 20px;
+    border:none;
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:1rem;
+    font-weight:bold;
+
+    background:white;
+    color:black;
+
+    transition:0.3s;
+
+    display:block;
+    margin:0 auto;
+}
+
+#entrar-btn:hover{
+    transform:scale(1.05);
+}@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    padding:30px;
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    color:white;
+
+    background:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,0.15) 1px, transparent 2px),
+    radial-gradient(circle at 80% 40%, rgba(255,255,255,0.12) 1px, transparent 2px),
+    radial-gradient(circle at 50% 70%, rgba(255,255,255,0.10) 1px, transparent 2px),
+    linear-gradient(180deg,#32399d,#1d6a97,#b33e9a,#e53786);
+}
+
+/* TITULOS */
+h1, h2, h3, h4, h5, h6{
+    font-family:'Cormorant Garamond', serif; 
+}
+
+h1{ font-size:3.5rem; margin:20px 0 40px; 
+font-weight:700; }
+
+h2{ font-size:2.5rem; margin-bottom:10px;
+text-align:center; }
+
+h3{ font-size:2rem; margin-bottom:10px; }
+
+h4{ font-size:1.6rem; margin-top:20px; }
+
+h5{ font-size:1.6rem; margin-top:20px;
+text-align:left }
+
+h6{ font-size:1.4rem; margin-top:20px;
+text-align:left }
+
+/* SEÇÕES */
+section{
+    max-width:900px;
+    margin:20px auto;
+    padding:25px;
+
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+}
+
+/* TEXTOS */
+p{
+    line-height:1.8;
+    text-align:center;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:15px;
+
+    width:100%;
+    max-width:900px;
+
+    margin:20px auto;
+}
+
+.card{
+    background:rgba(255,255,255,0.15);
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+    transition:0.2s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    background:rgba(255,255,255,0.25);
+}
+
+.projeto-card p {
+    font-size:1.5rem;
+    font-weight:500;
+
+}
+
+/* PROJETO */
+.projeto-card img{
+    width:100%;
+    max-width:500px;
+    display:block;
+    margin:20px auto;
+    border-radius:15px;
+}
+
+/* RESPONSIVO */
+@media(max-width:900px){
+    .cards{ grid-template-columns:repeat(2, 1fr); }
+}
+
+@media(max-width:500px){
+    .cards{ grid-template-columns:1fr; }
+}
+
+.estrela{
+    position:fixed;
+    top:-20px;
+
+    color:rgb(246, 238, 0);
+    font-size:20px;
+
+    pointer-events:none;
+
+    z-index:999;
+
+    animation:cair linear forwards;
+}
+
+@keyframes cair{
+
+    from{
+        transform:translateY(-20px);
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(110vh);
+        opacity:0;
+    }
+
+}
